@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Web calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <h2>Калькулятор: Додавання та Віднімання</h2>
+        <input type="number" id="num1" placeholder="Число 1" step="any">
+        <input type="number" id="num2" placeholder="Число 2" step="any">
+        <div>
+            <button onclick="calculate('sum')">Додати</button>
+            <button onclick="calculate('subtract')">Відняти</button>
+        </div>
+        <div id="result">Результат: </div>
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #e6f3fa; /* Світло-блакитний фон */
+            margin: 0;
+        }
+        .calculator {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Тінь для картки */
+            text-align: center;
+        }
+        h2 {
+            color: #2c3e50; /* Темний синій заголовок */
+            margin-bottom: 20px;
+        }
+        input {
+            width: 100px;
+            padding: 8px;
+            margin: 5px;
+            border: 2px solid #3498db; /* Блакитна рамка */
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        input:focus {
+            outline: none;
+            border-color: #2980b9; /* Темніша рамка при фокусі */
+        }
+        button {
+            padding: 8px 15px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            background-color: #3498db; /* Блакитний колір кнопок */
+            color: white;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background-color 0.3s; /* Плавна зміна кольору */
+        }
+        button:hover {
+            background-color: #2980b9; /* Темніший при наведенні */
+        }
+        #result {
+            margin-top: 20px;
+            font-size: 18px;
+            color: #2c3e50;
+            font-weight: bold;
+        }
+        .error {
+            color: #e74c3c; /* Червоний для помилок */
+        }
